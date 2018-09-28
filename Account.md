@@ -1,0 +1,3 @@
+CYBEX accounts have to be registered on the blockchain. Upon registration they are assigned an incrementing identifier (account id). The participants are forced to have a named account on the blockchain. Furthermore, most transactions are tied to an account name and can thus be linked to individuals (this includes transfers, trades, etc.).
+
+This separated the identity from the transaction authorizing signature. Furthermore, both rights (we call them permissions) can split among an arbitrary complex relation of people (we call them authorities) using weights and a required threshold.
