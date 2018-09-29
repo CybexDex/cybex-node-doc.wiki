@@ -29,3 +29,15 @@ This simplifies the signing coordination problem, enables people to change their
 - When the proposed transaction has the approval of all accounts, it is confirmed.
 
 The proposal system allows for arbitrarily complex or recursively nested authorities. If a recursive authority (i.e. an authority which requires approval of &#39;nested&#39; authorities on other accounts) is required for a proposal, then a second proposal can be used to grant the nested authority&#39;s approval. That is, a second proposal can be created which, when sufficiently approved, adds the approval of a nested authority to the first proposal. This multiple-proposal scheme can be used to acquire approval for an arbitrarily deep authority tree.
+
+### Place Order
+
+In CYBEX, almost any asset can be traded with all other assets. Once we have picked two assets, we usually refer to a market pair. For instance, we can trade USD against EUR in the USD:EUR pair.
+
+For sake of consistency, we will use the generalized terms base and quote such that pairs are represented as:
+ 
+quote : base
+
+and for instance with base being USD and quote being EUR, denote the EUR:USD pair.
+
+To place a trading order, it is required to fill the form on either the ask or the bid side (respectively, buy or sell side). You will need to define a price and an amount to sell/buy. The cost for this order will be calculated automatically. Note that there will be an additional fee required to actually place the order.
