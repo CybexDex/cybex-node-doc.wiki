@@ -50,15 +50,17 @@ In order to reclaim his crypto tokens on their native blockchain, the users send
 
 ### Market-Pegged Assets (MPAs)
 
-A crypto-currency, with the properties and advantages of Bitcoin, that is capable of maintaining price parity with a globally adopted currency (e.g. U.S. dollar), has high utility for convenient and censorship resistant commerce. This can be achieved by CYBEX&#39;s market pegged assets (MPA), a new type of freely traded digital asset whose value is meant to track the value of a conventional underlying asset by means of an over-collateralized, smart-contract secured blockchain loan.
+CYBEX’s market pegged assets (MPA) is a new type of freely traded digital asset whose value is meant to track the value of a conventional underlying asset by means of an over-collateralized, smart-contract secured blockchain loan.
+
+SmartCoins always have 100% or more of their value backed by the BitShares core currency, BTS, to which they can be converted at any time at an exchange rate set by a trustworthy price feed. In all but the most extreme market conditions, SmartCoins are guaranteed to be worth at least their face value (and perhaps more, in some circumstances). 
 
 Instead of creating a UIA where the full control over supply is in the hands of the issuer, we can also create a Market Pegged Asset (MPA) and let the market deal with demand and supply. All we need is a fair price and another asset that can be used as collateral.
 
 Why would we need collateral for? Since the issuer of an MPA has no control over the supply, the blockchain protocol deals with increasing and decreasing supply. In order for a user to get some of the new coins, he will need to put collateral into a smart contract (technically, this contract is a collateralized loan).
 
-A simple example would be an MPA that is backed by USD (a stable crypto token within CYBEX) that requires a collateral ratio of 200%. Then, in order to get new coin, we can borrow 100 USD worth of new coins by paying 200 USD.
+A simple example would be an MPA that is backed by USDT (a stable crypto token within CYBEX) that requires a collateral ratio of 200%. Then, in order to get new coin, we can borrow 100 USDT worth of new coins by paying 200 USDT.
 
-By this, the supply of your coin is increased by 100. But how would it be decreased? The USD are locked in the smart contract and can only be reclaimed if the debt (here, 100 coins) are returned. Returning them will result in the coins being removed from the supply because they are no longer backed by any collateral.
+By this, the supply of your coin is increased by 100. But how would it be decreased? The USDT are locked in the smart contract and can only be reclaimed if the debt (here, 100 coins) are returned. Returning them will result in the coins being removed from the supply because they are no longer backed by any collateral.
 
 So, what for do we need a fair price? Remember that we chose a collateral ratio of 200%? That number tells us how well backed your coins are by the collateral. But what would happen if the value of your coin goes to the moon? Then your collateral ratio will reduce to say 150%. At a certain percentage, the blockchain will automatically trigger so called Margin Calls which will
 
