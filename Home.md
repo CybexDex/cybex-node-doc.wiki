@@ -9,18 +9,18 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 * 调用及通知
   * [HTTP及Websocket调用](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP及Websocket调用)
   * [数据库通知](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/数据库通知)
-
+  
 * 区块链API
   * 数据库API
-    * [对象](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/objects.md)
-    * [区块和事务](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
-    * [区块链全局](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/globals.md)
-    * [账户](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/accounts.md)
-    * [余额](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/balances.md)
-    * [资产](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
-    * [市场/喂价](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
-    * [见证人节点](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
-    * [理事会成员](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
+     * [对象](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/objects.md)
+     * [区块和事务](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
+     * [区块链全局](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/globals.md)
+     * [账户](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/accounts.md)
+     * [余额](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/balances.md)
+     * [资产](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
+     * [市场/喂价](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
+     * [见证人节点](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
+     * [理事会成员](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
   * 账户历史API
   * 加密API
   * 网络广播API
@@ -33,13 +33,13 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [操作结构说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [常用数据结构 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-
 * [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### 库
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
-* JavaScript库
+
+* [JavaScript库](https://github.com/CybexDex/cybexjs)
   * [JS库详解一：ChainStore (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/05/25/bitsharesjs_detail_chainstore.html)
   * [JS库详解二：交易广播 (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/06/08/bitsharesjs_detail_transaction_broadcast.html)
 
@@ -93,6 +93,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 ### Libraries
 
 * Python Library
+
 * [JavaScript Library](https://github.com/CybexDex/cybexjs)
   * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
   * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
