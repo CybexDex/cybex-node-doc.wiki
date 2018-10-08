@@ -4,7 +4,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ### 概述
 
-* 区块链对象及ID
+* [区块链对象及ID](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链对象及ID)
 
 ### 应用场景
 
