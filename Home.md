@@ -1,3 +1,3 @@
-CYBEX区块链相关产品及技术文档。
+CYBEX区块链使用手册及技术文档。
 
-CYBEX blockchain products introduction and technical documentation.
+CYBEX blockchain user guide and technical documentation.
