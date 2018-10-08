@@ -1,9 +1,12 @@
-In CYBEX, Websocket calls are stateful and accessible via regular JSON formatted websocket connection. The parameters params in both ways have the following structure:
+In CYBEX, both HTTP and Websocket calls are accessible via regular JSON formatted websocket connection.The parameters `params` in both ways have the following structure:
 ```
 [API-identifier, Method-to-Call, Call-Parameters]
 ```
 
 **HTTP Call**
+
+HTTP calls query the database by read-only mode. Websocket calls can also perform database modification.
+
 ```
 $ curl --data '{"jsonrpc": "2.0", "method": "call", "params": [0, "get_accounts", [["1.2.0"]]], "id": 1}' http://127.0.0.1:8090/rpc
 ```
@@ -13,14 +16,16 @@ $ curl --data '{"jsonrpc": "2.0", "method": "call", "params": [0, "get_accounts"
 ```
 
 
-**Websocket Call with wscat**
+**Websocket Call with wscat** 
+ 
 The following will show the usage of websocket connections. We make use of the wscat application available via npm:
 ```
 $ npm install -g wscat
 $ wscat -c ws://127.0.0.1:8090   
 > {"id":1, "method":"call", "params":[0,"get_accounts",[["1.2.0"]]]}  
 ```
-**Successful Call**
+**Successful Call**  
+
 The API will return a properly JSON formated response carrying the same id as the request to distinguish subsequent calls.
 ```
 < {"id":1,"result":[{"id":"1.2.0","annotations":[],"membership_expiration_date":"1969-12-31T23:59:59","registrar":"1.2.0","referrer":"1.2.0","lifetime_referrer":"1.2.0","network_fee_percenta
