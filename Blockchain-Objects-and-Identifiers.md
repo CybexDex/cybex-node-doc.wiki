@@ -5,23 +5,23 @@ In the protocol space, there are raw objects such as, accounts, assets, committe
 
 On the BitShares blockchains there are no addresses, but objects identified by a unique id, a type and a space in the form:
 
-_**space.type.id**_
-
-
+`space.type.id`
 
 **List of commonly used objects**
 
-To get a feeling about what these objects do, we recommend to obtain these exemplary objects.
-_2.0.0 (global blockchain parameters)_
-_2.1.0 (current blockchain data)_
-_1.2.0 (committee-account details)_
-_1.3.0 (core asset details)_
+
+
+To get a feeling about what these objects do, we recommend to obtain these exemplary objects.  
+_2.0.0 (global blockchain parameters)_  
+_2.1.0 (current blockchain data)_  
+_1.2.0 (committee-account details)_  
+_1.3.0 (core asset details)_  
 
 For advanced users that want to deal with the C++ code of graphene, we here list the definition of object_type and impl_object_type:
 
 **Protocol Space (1.x.x)**
 
-_enum graphene::chain::object_type_
+_enum `graphene::chain::object_type`_
 
 Values:  
 null_object_type  
@@ -40,10 +40,11 @@ withdraw_permission_object_type
 vesting_balance_object_type  
 worker_object_type  
 balance_object_type  
+OBJECT_TYPE_COUNT  
 
 **Implementattion Space (2.x.x)**
 
-_enum graphene::chain::impl_object_type_
+_enum `graphene::chain::impl_object_type`_
 
 Values:  
 impl_global_property_object_type  
