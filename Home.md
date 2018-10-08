@@ -1,4 +1,4 @@
-CYBEX区块链使用手册及技术文档。
+CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到对应解释。
 
 ## 开发接入
 
@@ -10,7 +10,7 @@ CYBEX区块链使用手册及技术文档。
 
 ***
 
-CYBEX blockchain user guide and technical documentation.
+The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ## INTEGRATION GUIDE
 
