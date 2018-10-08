@@ -1,9 +1,9 @@
-CYBEX中任意节点包含两种API接⼝，所有API数据均使用JSON-RPC2.0形式。 可以选择使用HTTP或Websockets⽅式进⾏访问。 两种方式的params参数结构均为：
+CYBEX中任意节点包含两种API接⼝，所有API数据均使用JSON-RPC2.0形式。可以选择使用HTTP或Websocket⽅式进⾏访问。两种方式的params参数结构均为：  
 ```
 [API-identifier, Method-to-Call, Call-Parameters]
 ```
 
-**HTTP⽅方式仅允许只读的查询数据库，如:**
+**HTTP⽅式仅允许只读的查询数据库，如:**
 ```
 $ curl --data '{"jsonrpc": "2.0", "method": "call", "params": [0, "get_accounts", [["1.2.0"]]], "id": 1}' http://127.0.0.1:8090/rpc
 ```  
