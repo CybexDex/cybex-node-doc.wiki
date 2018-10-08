@@ -41,13 +41,11 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
 
-* [JavaScript库](https://github.com/CybexDex/cybexjs)
-  * [JavaScript Websocket库(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
-  * [JavaScript 库(by Bitshares)](https://github.com/bitshares/bitsharesjs)
+* JavaScript库 (编辑中)
 
-## 应用场景
+## 应用场景（编辑中）
 
-### 加密数字货币钱包（编辑中）
+### 加密数字货币钱包
 
 * 用户场景
 * 业务流程
@@ -97,7 +95,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * Python Library (Editing)
 
-* [JavaScript Library](https://github.com/CybexDex/cybexjs)
+* JavaScript Library
   * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
   * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
