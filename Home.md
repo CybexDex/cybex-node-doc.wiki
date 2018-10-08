@@ -52,7 +52,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
     * [Assets](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
     * [Markets/feeds](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
     * [Witnesses](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
-* [Committee members](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
+    * [Committee members](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
   * Account History API
   * Crypto API
   * Network Broadcast API
