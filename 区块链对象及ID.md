@@ -13,6 +13,38 @@ CYBEX中的所有标准数据结构都由唯一ID进行标识，ID采用三段�
 
 **常用对象列表**
 
+| ID | 对象类型 |
+| --- | --- |
+| 1.1.x | base object |
+| 1.2.x | account object |
+| 1.3.x | asset object |
+| 1.4.x | force settlement object |
+| 1.5.x | committee member object |
+| 1.6.x | witness object |
+| 1.7.x | limit order object |
+| 1.8.x | call order object |
+| 1.9.x | custom object |
+| 1.10.x | proposal object |
+| 1.11.x | operation history object |
+| 1.12.x | withdraw permission object |
+| 1.13.x | vesting balance object |
+| 1.14.x | worker object |
+| 1.15.x | balance object |
+| 2.0.x | global\_property\_object |
+| 2.1.x | dynamic\_global\_property\_object |
+| 2.3.x | asset\_dynamic\_data |
+| 2.4.x | asset\_bitasset\_data |
+| 2.5.x | account\_balance\_object |
+| 2.6.x | account\_statistics\_object |
+| 2.7.x | transaction\_object |
+| 2.8.x | block\_summary\_object |
+| 2.9.x | account\_transaction\_history\_object |
+| 2.10.x | blinded\_balance\_object |
+| 2.11.x | chain\_property\_object |
+| 2.12.x | witness\_schedule\_object |
+| 2.13.x | budget\_record\_object |
+| 2.14.x | special\_authority\_object |
+
 以下为区块链定义的基础数据ID：  
 _2.0.0（区块链全局参数）_  
 _2.1.0（当前区块链数据）_  
