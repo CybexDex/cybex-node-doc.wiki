@@ -4,6 +4,10 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ### API文档
 
+* 调用及通知
+  * [HTTP及Websocket调用](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
+  * 通知
+
 * 区块链API
   * 数据库API
     * [对象](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/objects.md)
@@ -30,9 +34,14 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
-### 应用场景
+### 库
 
-* 加密数字货币钱包
+* [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
+* JS库
+
+## 应用场景
+
+### 加密数字货币钱包
 
 ***
 
@@ -41,6 +50,10 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 ## INTEGRATION GUIDE
 
 ### API Guide
+
+* Calls and Notifications
+  * [HTTP and Websocket Calls](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
+  * Notifications
 
 * Blockchain APIs
   * Database API
@@ -68,6 +81,11 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
-### Use-Cases
+### Libraries
 
-* Cryptocurrency Wallet
+* [Python Library](待添加)
+* JS Library
+
+## USE CASES
+
+### Cryptocurrency Wallet
