@@ -6,6 +6,8 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * 区块链API
   * 数据库API
+    * 对象
+    * 账户
   * 账户历史API
   * 加密API
   * 网络广播API
@@ -21,7 +23,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ### 应用场景
 
-1. 加密数字货币钱包
+* 加密数字货币钱包
 
 ***
 
@@ -33,6 +35,15 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * Blockchain APIs
   * Database API
+    * Objects
+    * Blocks and transactions
+    * Globals
+    * Accounts
+    * Balances
+    * Assets
+    * Markets/feeds
+    * Witnesses
+    * Committee members
   * Account History API
   * Crypto API
   * Network Broadcast API
@@ -48,4 +59,4 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ### Use-Cases
 
-1. Cryptocurrency Wallet
+* Cryptocurrency Wallet
