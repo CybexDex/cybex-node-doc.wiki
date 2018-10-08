@@ -6,15 +6,15 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * 区块链API
   * 数据库API
-    * 对象
-    * 区块和事务
-    * 区块链全局
-    * 账户
-    * 余额
-    * 资产
-    * 市场 / 喂价
-    * 见证人节点
-    * 理事会成员
+    * [对象](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/objects.md)
+    * [区块和事务](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
+    * [区块链全局](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/globals.md)
+    * [账户](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/accounts.md)
+    * [余额](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/balances.md)
+    * [资产](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
+    * [市场/喂价](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
+    * [见证人节点](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
+    * [理事会成员](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
   * 账户历史API
   * 加密API
   * 网络广播API
@@ -50,7 +50,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
     * [Accounts](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/accounts.md)
     * [Balances](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/balances.md)
     * [Assets](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
-    * [Markets / feeds](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
+    * [Markets/feeds](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
     * [Witnesses](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
 * [Committee members](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
   * Account History API
