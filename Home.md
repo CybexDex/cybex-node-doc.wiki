@@ -11,7 +11,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
   * [数据库通知](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/数据库通知)
   
 * 区块链API
-  * 数据库API
+  * 数据库API（Gabby补充注释中）
      * [对象](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/objects.md)
      * [区块和事务](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
      * [区块链全局](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/globals.md)
@@ -33,7 +33,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [操作结构](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [常用操作 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-  * 常用操作说明（编辑中）
+  * 常用操作说明（待Gabby整理）
 
 * [数据类型](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
@@ -41,9 +41,9 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
 
-* JavaScript库 (编辑中)
+* JavaScript库 (大为编写中)
 
-## 应用场景（编辑中）
+## 应用场景（待Gabby整理）
 
 ### 加密数字货币钱包
 
@@ -93,13 +93,13 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ### Libraries
 
-* Python Library (Editing)
+* Python Library (YoYo编写中)
 
 * JavaScript Library
   * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
   * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
-## USE CASES (Editing)
+## USE CASES (待Gabby整理后翻译)
 
 ### Cryptocurrency Wallet
 
