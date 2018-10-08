@@ -1,5 +1,7 @@
 CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到对应解释。
 
+> 注意：CYBEX基于著名的区块链解决方案BitShares及其底层的石墨烯区块链库升级扩展而来，因此，技术文档中的部分将直接引用Bitshares的现有石墨烯技术文档，所有引用内容将会直接链接至原文档并注明出处。
+
 ## 开发接入
 
 ### API文档
@@ -30,14 +32,16 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 ### 操作结构数据说明
 
 * [操作结构说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
-  * [常用数据结构](https://bitshares.org/doxygen/group__operations.html)
+  * [常用数据结构 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
 
 * [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### 库
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
-* JS库
+* JavaScript库
+  * [JS库详解一：ChainStore (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/05/25/bitsharesjs_detail_chainstore.html)
+  * [JS库详解二：交易广播 (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/06/08/bitsharesjs_detail_transaction_broadcast.html)
 
 ## 应用场景
 
@@ -49,6 +53,8 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 ***
 
 The glossary of terms in CYBEX technical documentation is provided on the right.
+
+> Caution: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
 
 ## INTEGRATION GUIDE
 
@@ -80,14 +86,16 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 ### Operations and Types
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
-  * [Core Operations](https://bitshares.org/doxygen/group__operations.html)
+  * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
 
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### Libraries
 
 * Python Library
-* JS Library
+* [JavaScript Library](https://github.com/CybexDex/cybexjs)
+  * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
+  * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
 ## USE CASES
 
