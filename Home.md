@@ -5,8 +5,8 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 ### API文档
 
 * 调用及通知
-  * [HTTP及Websocket调用](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
-  * 通知
+  * [HTTP及Websocket调用](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP及Websocket调用)
+  * [数据库通知](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/数据库通知)
 
 * 区块链API
   * 数据库API
@@ -43,6 +43,9 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ### 加密数字货币钱包
 
+* 用户场景
+* 业务流程
+
 ***
 
 The glossary of terms in CYBEX technical documentation is provided on the right.
@@ -53,7 +56,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * Calls and Notifications
   * [HTTP and Websocket Calls](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
-  * Notifications
+  * [Database Notifications](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Database-Notifications)
 
 * Blockchain APIs
   * Database API
@@ -83,9 +86,10 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ### Libraries
 
-* [Python Library](待添加)
+* Python Library
 * JS Library
 
 ## USE CASES
 
-### Cryptocurrency Wallet
+* Business Scenario
+* Workflow
