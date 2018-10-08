@@ -2,6 +2,12 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ## 开发接入
 
+### 概述
+
+* 对象及ID
+
+### 应用接入
+
 1. 加密数字货币钱包集成CYBEX
 * Operation文档
 * API文档
@@ -13,6 +19,12 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ## INTEGRATION GUIDE
+
+### Overview
+
+* Objects and APIs
+
+### Use-Cases
 
 1. Cryptocurrency Wallet
 * Operation Guide
