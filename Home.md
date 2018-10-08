@@ -4,15 +4,15 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 ### 概述
 
-* 对象及ID
+* 区块链对象及ID
 
 ### 应用接入
 
 1. 加密数字货币钱包集成CYBEX
 * 操作数据结构
 * API文档
-* Python库
-* JS库
+* Python辅助库
+* JS辅助库
 
 ***
 
@@ -22,7 +22,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ### Overview
 
-* Blockchain Objects and Identifiers
+* [Blockchain Objects and Identifiers](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
 
 ### Use-Cases
 
