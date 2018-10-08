@@ -14,9 +14,14 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 * 区块对象及标识  
   * [对象及ID](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链对象及ID)
 
+### 操作结构数据说明
+
+* 常见操作结构
+* 类型说明
+
 ### 应用场景
 
-1. 加密数字货币钱包集成CYBEX
+1. 加密数字货币钱包
 
 ***
 
@@ -35,6 +40,11 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * Blockchain Objects and Identifiers  
   * [Objects and IDs](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
+
+### Operations and Types
+
+* Core Operations
+* Types
 
 ### Use-Cases
 
