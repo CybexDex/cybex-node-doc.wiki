@@ -20,13 +20,14 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
   * 网络广播API
   * 网络节点API
 
-* 区块对象及标识  
+* 区块对象及标识
   * [对象及ID](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链对象及ID)
 
 ### 操作结构数据说明
 
 * [操作结构说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * 常用数据结构
+
 * [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### 应用场景
@@ -51,19 +52,20 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
     * [Assets](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/assets.md)
     * [Markets / feeds](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/markets-feeds.md)
     * [Witnesses](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/witnesses.md)
-    * [Committee members](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
+* [Committee members](https://github.com/NebulaCybexDEX/cybex-node-doc/blob/master/database-api/committee-members.md)
   * Account History API
   * Crypto API
   * Network Broadcast API
   * Network Nodes API
 
-* Blockchain Objects and Identifiers  
+* Blockchain Objects and Identifiers
   * [Objects and IDs](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
 
 ### Operations and Types
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * Core Operations
+
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### Use-Cases
