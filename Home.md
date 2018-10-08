@@ -87,7 +87,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-  * Core Operation Introduction (Editing)
+  * Core Operation Introduction
 
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
