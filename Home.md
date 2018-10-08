@@ -26,6 +26,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 ### 操作结构数据说明
 
 * [操作结构说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
+  * 常用数据结构
 * [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### 应用场景
@@ -62,6 +63,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 ### Operations and Types
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
+  * Core Operations
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### Use-Cases
