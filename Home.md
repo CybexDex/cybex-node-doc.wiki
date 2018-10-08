@@ -22,7 +22,7 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 ### Overview
 
-* Objects and APIs
+* Blockchain Objects and Identifiers
 
 ### Use-Cases
 
