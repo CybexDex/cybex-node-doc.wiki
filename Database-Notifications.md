@@ -12,10 +12,6 @@ To simplify development a global subscription callback can be registered.
 
  Notifications for incoming _unconfirmed_ transactions. 
 
-`set_block_applied_callback(blockid):`
-
- Gives a notification whenever the block `blockid` is applied to the blockchain.
-
 ` subscribe_to_market(int identifier, asset_id a, asset_id b)):`
 
  Subscribes to market changes in market `a:b` and sends notifications with id `identifier`.
