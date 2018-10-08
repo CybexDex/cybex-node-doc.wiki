@@ -29,23 +29,25 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 * 区块对象及标识
   * [对象及ID](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链对象及ID)
 
-### 操作结构数据说明
+### 操作结构及数据类型
 
-* [操作结构说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
-  * [常用数据结构 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-* [数据类型说明](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
+* [操作结构](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
+  * [常用操作 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
+  * 常用操作说明（编辑中）
+
+* [数据类型](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### 库
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
 
 * [JavaScript库](https://github.com/CybexDex/cybexjs)
-  * [JS库详解一：ChainStore (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/05/25/bitsharesjs_detail_chainstore.html)
-  * [JS库详解二：交易广播 (by 小福星(Pluswave))](https://blog.xiaofuxing.name/2017/06/08/bitsharesjs_detail_transaction_broadcast.html)
+  * [JavaScript Websocket库(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
+  * [JavaScript 库(by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
 ## 应用场景
 
-### 加密数字货币钱包
+### 加密数字货币钱包（编辑中）
 
 * 用户场景
 * 业务流程
@@ -54,7 +56,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 The glossary of terms in CYBEX technical documentation is provided on the right.
 
-> Caution: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
+> Notes: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
 
 ## INTEGRATION GUIDE
 
@@ -87,18 +89,21 @@ The glossary of terms in CYBEX technical documentation is provided on the right.
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
+  * Core Operation Introduction (Editing)
 
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### Libraries
 
-* Python Library
+* Python Library (Editing)
 
 * [JavaScript Library](https://github.com/CybexDex/cybexjs)
   * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
   * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
-## USE CASES
+## USE CASES (Editing)
+
+### Cryptocurrency Wallet
 
 * Business Scenario
 * Workflow
