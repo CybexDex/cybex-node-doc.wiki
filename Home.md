@@ -41,7 +41,7 @@ CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到
 
 * [Python库](https://github.com/NebulaCybexDEX/cybex-node-doc/tree/master/transaction/python)
 
-* JavaScript库
+* [JavaScript库](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/JavaScript库)
 
 ## 应用场景
 
