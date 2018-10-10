@@ -1,7 +1,5 @@
 > The description of technical terms in CYBEX documentation is provided in the following.
 
-## CYBEX USER GUIDE (TECHNICAL TERMS)
-
 ### Consensus & Blockchain Governance
 * [Consensus Technology](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Consensus-Technology)
 * [Decentral Autonomous Companies](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Decentral-Autonomous-Companies)
