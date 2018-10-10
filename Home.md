@@ -1,117 +1,45 @@
-CYBEX技术文档中所涉及的所有名词，均可以在右侧目录下找到对应解释。
+## CYBEX开发者社区概述（CYBEX DEVELOPERS OVERVIEW）
 
-> 注意：CYBEX基于著名的区块链解决方案BitShares及其底层的石墨烯区块链库升级扩展而来，因此，技术文档中的部分将直接引用Bitshares的现有石墨烯技术文档，所有引用内容将会直接链接至原文档并注明出处。
+欢迎你使用CYBEX开放平台提供的开发服务！
 
-## 开发接入
+Welcome to use the development services provided by the CYBEX Developers!
 
-### API文档
+CYBEX开放平台是一个开源的区块链开发者社区，通过接口等形式向个体开发者和商业合作伙伴输出区块链开发工具，帮助他们创建、运营更为高效的去中心化应用。
 
-* 调用及通知
-  * [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
-  * [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知)
-  
-* 区块链API
-  * 数据库API
-     * [对象](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
-     * [区块和事务](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
-     * [区块链全局](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/globals.md)
-     * [账户](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/accounts.md)
-     * [余额](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/balances.md)
-     * [资产](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/assets.md)
-     * [市场/喂价](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
-     * [见证人节点](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
-     * [理事会成员](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
-  * 账户历史API
-  * 加密API
-  * 网络广播API
-  * 网络节点API
+CYBEX Developers is an open-source blockchain community. It provides developers and business enterprises with a platform on which to build, deploy and run high-performing decentralized applications.
 
-* 区块对象及标识
-  * [对象及ID](https://github.com/CybexDex/cybex-node-doc/wiki/区块链对象及ID)
+除此之外，如果您认同CYBEX公链背后的共识机制，希望通过区块链技术为传统互联网行业技术革新做出贡献。CYBEX将真挚地邀请您成为CYBEX全球开发者社区的一员，并且参与CYBEX公链的治理、建设和运营。
 
-### 操作结构及数据类型
+Moreover, if you agree the DPoS consensus behind CYBEX public blockchain and look to extend the innovation of the blockchain to all industries that rely upon the internet to provide their services. The CYBEX is inviting you to join the global community of developers who all share the same goal of participating and contributing in CYBEX blockchain governance, creation and operation. 
 
-* [操作结构](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
-  * [常用操作 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-  * 常用操作说明
+CYBEX为开发者提供以下帮助：
 
-* [数据类型](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
+CYBEX provides the following supports for developers：
 
-### 库
+* **接口支持**：CYBEX网络向开发者提供开发服务开放接口。
+* **APIs**: Entitled to use the relevant APIs in CYBEX network. 
 
-* [Python库](https://github.com/CybexDex/cybex-node-doc/tree/master/transaction/python)
+* **开发工具**：包括Python，JavaScript等语言的辅助库及Demo示例。
+* **Tools**: Various libraries (such as Python, JavaScript) and available demos.
 
-* [JavaScript库](https://github.com/CybexDex/cybex-node-doc/wiki/JavaScript库)
+* **服务保障**：丰富的技术和产品文档，高效的在线技术咨询支持
+* **Services**: Technical documentation, online support and training.
 
-## 应用场景
 
-### 已经发行的通证
-接入CYBEX网络并通过DEX交易所提升自身流动性
-* [成为CYBEX网关](https://github.com/CybexDex/cybex-node-doc/wiki/成为CYBEX网关)
-* 开发指南
 
-### 加密数字货币钱包
-使用CYBEX链上资产为用户提供传统支付服务
-* 运行并使用CLI-Wallet
-* 开发指南
+## CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
 
-***
+#### 商业合作（Business Cooperation）
 
-The glossary of terms in CYBEX technical documentation is provided on the right.
+CYBEX将为生态社区中的银行、交易所和其他金融服务平台提供定制化的解决方案，同时帮助他们完成金融基础设施建设，以便他们更好地服务于终端客户。
 
-> Notes: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
+CYBEX provides solutions for the banks, exchanges and merchants in the network. Under the help of decentralized technology and CYBEX financial infrastructure, business enterprises will provide their customers with better services.
 
-## INTEGRATION GUIDE
+#### CYB持有人（CYBEX Shareholders）
 
-### API Guide
+已经是CYBEX社区成员的股东（无论是否是开发者）都可以基于自身能力申请CYBEX[预算项目](https://github.com/CybexDex/cybex-node-doc/wiki/区块链组件)。
 
-* Calls and Notifications
-  * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
-  * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
+Every CYBEX shareholder can apply for [budget items](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Units) no matter whether you are a developer or not.
 
-* Blockchain APIs
-  * Database API
-    * [Objects](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
-    * [Blocks and transactions](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
-    * [Globals](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/globals.md)
-    * [Accounts](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/accounts.md)
-    * [Balances](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/balances.md)
-    * [Assets](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/assets.md)
-    * [Markets/feeds](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
-    * [Witnesses](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
-    * [Committee members](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
-  * Account History API
-  * Crypto API
-  * Network Broadcast API
-  * Network Nodes API
-
-* Blockchain Objects and Identifiers
-  * [Objects and IDs](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
-
-### Operations and Types
-
-* [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
-  * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-  * Core Operation Introduction
-
-* [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
-
-### Libraries
-
-* Python Library
-
-* JavaScript Library
-  * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
-  * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
-
-## USE CASES
-
-### Established Altcoins and Tokens
-interact with CYBEX network and make use of DEX to increase liquidity
-* [Become a CYBEX Gateway (by Daniel Larimer)](http://bytemaster.github.io/update/2014/12/18/Benefits-of-Being-a-BitShares-Gateway/#)
-* Integration Instructions
-
-### Cryptocurrency Wallets
-make use of the assets of CYBEX network as a traditional payment solutions
-* Run and Use Cli-Wallet
-* Integration Instructions
+* [预算项目申请指南（Budget Items Application Guide）]()  
+* [预算项目申请表（Budget Items Application Template）]()
