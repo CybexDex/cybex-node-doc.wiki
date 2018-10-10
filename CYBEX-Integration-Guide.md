@@ -1,0 +1,38 @@
+> Notes: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
+
+### API Guide
+
+* Calls and Notifications
+  * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
+  * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
+* Blockchain APIs
+  * Database API
+    * [Objects](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
+    * [Blocks and transactions](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
+    * [Globals](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/globals.md)
+    * [Accounts](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/accounts.md)
+    * [Balances](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/balances.md)
+    * [Assets](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/assets.md)
+    * [Markets/feeds](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
+    * [Witnesses](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
+    * [Committee members](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
+  * Account History API
+  * Crypto API
+  * Network Broadcast API
+  * Network Nodes API
+* Blockchain Objects and Identifiers
+  * [Objects and IDs](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
+
+### Operations and Types
+
+* [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
+  * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
+  * Core Operation Introduction
+* [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
+
+### Libraries
+
+* Python Library
+* JavaScript Library
+  * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
+  * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
