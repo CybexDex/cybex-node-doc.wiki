@@ -2,7 +2,7 @@
 
 ### Consensus & Blockchain Governance
 * [Consensus Technology](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Consensus-Technology)
-* [Decentral Autonomous Companies](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Decentral-Autonomous-Companies)
+* [Decentralized Autonomous Companies](https://github.com/CybexDex/cybex-node-doc/wiki/Decentralized-Autonomous-Companies)
 * [Base Token](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Base-Token)
 * [Blockchain Units](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
   * [Shareholders](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
