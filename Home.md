@@ -10,7 +10,7 @@ CYBEX Developers is an open-source blockchain community. It provides developers 
 
 除此之外，如果您认同CYBEX公链背后的共识机制，希望通过区块链技术为传统互联网行业技术革新做出贡献。CYBEX将真挚地邀请您成为CYBEX全球开发者社区的一员，并且参与CYBEX公链的治理、建设和运营。
 
-Moreover, if you agree the DPoS consensus behind CYBEX public blockchain and look to extend the innovation of the blockchain to all industries that rely upon the internet to provide their services. The CYBEX is inviting you to join the global community of developers who all share the same goal of participating and contributing in CYBEX blockchain governance, creation and operation. 
+Moreover, if you agree with the DPoS consensus behind CYBEX public blockchain and look to extend the innovation of the blockchain to all industries that rely upon the internet to provide their services. The CYBEX is inviting you to join the global community of developers who all share the same goal of participating and contributing in CYBEX blockchain governance, creation and operation. 
 
 CYBEX为开发者提供以下帮助：
 
