@@ -1,7 +1,5 @@
 > CYBEX技术文档中所涉及的所有名词，均可在以下内容中找到具体描述。
 
-## CYBEX使用手册（名词解释）
-
 ### 共识和区块链治理
 * [共识机制](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/共识机制)
 * [去中心化自治机构](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/去中心化自治机构)
