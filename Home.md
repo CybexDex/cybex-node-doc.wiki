@@ -1,4 +1,4 @@
-## CYBEX开发者社区概述（CYBEX DEVELOPERS OVERVIEW）
+### CYBEX开发者社区概述（CYBEX DEVELOPERS OVERVIEW）
 
 欢迎你使用CYBEX开放平台提供的开发服务！
 
@@ -27,7 +27,7 @@ CYBEX provides the following supports for developers：
 
 
 
-## CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
+### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
 
 #### 商业合作（Business Cooperation）
 
