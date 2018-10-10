@@ -1,0 +1,48 @@
+> The description of technical terms in CYBEX documentation is provided in the following.
+
+## CYBEX USER GUIDE (TECHNICAL TERMS)
+
+### Consensus & Blockchain Governance
+* [Consensus Technology](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Consensus-Technology)
+* [Decentral Autonomous Companies](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Decentral-Autonomous-Companies)
+* [Base Token](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Base-Token)
+* [Blockchain Units](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+  * [Shareholders](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+  * [Committee](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+  * [Witnesses](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+  * [Workers/Budget Items](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+  * [Marketer](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
+* [Delegated Proof of Stake](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Delegated-Proof-of-Stake)
+  * [Rational Behind DPOS](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Delegated-Proof-of-Stake)
+  * [Background](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Delegated-Proof-of-Stake)
+* [Blockchain Governance](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Governance)
+
+### Accounts & Memberships
+* [Terms](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Terms)
+* [Account](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Account)
+* [Permissions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Permissions)
+  * [Active Permissions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Permissions)
+  * [Owner Permissions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Permissions)
+  * [Memo Key](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Permissions)
+* [Authorities](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Authorities)
+  * [(Flat) Multi-Signature](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Authorities)
+  * [(Flat) Flexible Multi-Signature](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Authorities)
+  * [Multi-Hierarchical Flexible Multi-Signature](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Authorities)
+  * [Memo Key](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Authorities)
+* [Memberships](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Memberships)
+  * [Fees](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Memberships)
+  * [Referral Program](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Memberships)
+
+### Assets & Transactions
+* [Assets/Tokens](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+  * [User Issued Assets (UIAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+  * [Exchange Backed Assets (EBAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+  * [Market-Pegged Assets (MPAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+  * [Privatized Bit-Assets (PBAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+  * [Prediction Market Assets (PMAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
+* [Fee Pool](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Fee-Pool)
+* [Vesting Balances](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Vesting-Balances)
+* [Transactions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
+  * [Simple Transfers](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
+  * [Proposed Transactions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
+  * [Place Order](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
