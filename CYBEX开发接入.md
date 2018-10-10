@@ -1,0 +1,35 @@
+> 说明：CYBEX基于著名的区块链解决方案BitShares及其底层的石墨烯区块链库升级扩展而来，因此，技术文档中的部分将直接引用Bitshares的现有石墨烯技术文档，所有引用内容将会直接链接至原文档并注明出处。
+
+### API文档
+
+* 调用及通知
+  * [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
+  * [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知) 
+* 区块链API
+  * 数据库API
+     * [对象](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
+     * [区块和事务](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/blocks-and-transactions.md)
+     * [区块链全局](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/globals.md)
+     * [账户](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/accounts.md)
+     * [余额](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/balances.md)
+     * [资产](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/assets.md)
+     * [市场/喂价](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
+     * [见证人节点](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
+     * [理事会成员](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
+  * 账户历史API
+  * 加密API
+  * 网络广播API
+  * 网络节点API
+* 区块对象及标识
+  * [对象及ID](https://github.com/CybexDex/cybex-node-doc/wiki/区块链对象及ID)
+
+### 操作结构及类型
+
+* [操作结构](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
+  * [常用操作 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
+* [数据类型](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
+
+### 辅助库
+
+* [Python库](https://github.com/CybexDex/cybex-node-doc/tree/master/transaction/python)
+* [JavaScript库](https://github.com/CybexDex/cybex-node-doc/wiki/JavaScript库)
