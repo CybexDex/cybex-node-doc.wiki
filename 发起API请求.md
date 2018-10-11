@@ -109,3 +109,5 @@ tr.add_type_operation("account_create", { // 向交易中添加所需广播的�
  tr.add_signer(privKey); // 向交易添加签名，传入私钥
  await tr.broadcast(); // 广播交易，异步操作
 ```
+
+Operation的具体参数描述，请参考[相关名词解释](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX使用手册（名词解释）)
