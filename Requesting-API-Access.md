@@ -34,7 +34,7 @@ If you have restricted access then you may be required to put your username and 
 
 **2. Requesting Access to an API**
 
-Most data can be queried from the Database API-API to which we register with the following call::
+Most data can be queried from the Database API-API to which we register with the following call:
 
 ```
 > {"id":2,"method":"call","params":[1,"database",[]]}
