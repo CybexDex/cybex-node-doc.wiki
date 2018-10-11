@@ -4,6 +4,7 @@
 
 * 调用及通知
   * [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
+  * [发起API请求](https://github.com/CybexDex/cybex-node-doc/wiki/发起API请求)
   * [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知) 
 * 区块链API
   * 数据库API
@@ -16,10 +17,9 @@
      * [市场/喂价](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
      * [见证人节点](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
      * [理事会成员](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
-  * 账户历史API
-  * 加密API
-  * 网络广播API
-  * 网络节点API
+  * [账户历史API](http://docs.bitshares.org/api/history.html)
+  * [网络广播API](http://docs.bitshares.org/api/network_broadcast.html)
+  * [网络节点API](http://docs.bitshares.org/api/network_node.html)
 * 区块对象及标识
   * [对象及ID](https://github.com/CybexDex/cybex-node-doc/wiki/区块链对象及ID)
 
