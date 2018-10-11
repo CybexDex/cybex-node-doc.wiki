@@ -4,6 +4,7 @@
 
 * Calls and Notifications
   * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
+  * [Requesting API Access](https://github.com/CybexDex/cybex-node-doc/wiki/Requesting-API-Access)
   * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
 * Blockchain APIs
   * Database API
@@ -16,10 +17,9 @@
     * [Markets/feeds](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
     * [Witnesses](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
     * [Committee members](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
-  * Account History API
-  * Crypto API
-  * Network Broadcast API
-  * Network Nodes API
+  * [Account History API (by Bitshares)](http://docs.bitshares.org/api/history.html)
+  * [Network Broadcast API (by Bitshares)](http://docs.bitshares.org/api/network_broadcast.html)
+  * [Network Nodes API (by Bitshares)](http://docs.bitshares.org/api/network_node.html)
 * Blockchain Objects and Identifiers
   * [Objects and IDs](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
 
@@ -27,12 +27,11 @@
 
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
-  * Core Operation Introduction
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
 
 ### Libraries
 
 * Python Library
 * JavaScript Library
-  * [JavaScript Websocket Library(by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
-  * [JavaScript Library(by Bitshares)](https://github.com/bitshares/bitsharesjs)
+  * [JavaScript Websocket Library (by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
+  * [JavaScript Library (by Bitshares)](https://github.com/bitshares/bitsharesjs)
