@@ -46,4 +46,4 @@
   * [普通资产的买卖](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
 
 ### 钱包
-* [钱包](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/钱包)
+* [云钱包、本地钱包及脑钱包](https://github.com/CybexDex/cybex-node-doc/wiki/云钱包、本地钱包及脑钱包)
