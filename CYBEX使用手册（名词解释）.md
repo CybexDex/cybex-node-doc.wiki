@@ -44,3 +44,6 @@
   * [普通转账](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
   * [待审批事务](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
   * [普通资产的买卖](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
+
+### 钱包
+* [钱包](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/钱包)
