@@ -36,4 +36,4 @@
 
 ### 开发环境
 
-* [CYBEX测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
+* [测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
