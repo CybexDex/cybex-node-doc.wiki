@@ -38,4 +38,5 @@
 
 ### Development Environment
 
-* [Testing Nodes](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-Testing-Nodes)
+* [How to Run a Node](https://github.com/CybexDex/how-to-run-cybex-node)
+* [Connect to Testing Nodes](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-Testing-Nodes)
