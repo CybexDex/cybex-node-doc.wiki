@@ -37,4 +37,5 @@
 ### 开发环境
 
 * [如何搭建节点](https://github.com/CybexDex/how-to-run-cybex-node)
+* [节点插件介绍](https://github.com/CybexDex/cybex-node-doc/wiki/node-plugin-params)
 * [连接测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
