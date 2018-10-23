@@ -39,4 +39,5 @@
 ### Development Environment
 
 * [How to Run a Node](https://github.com/CybexDex/how-to-run-cybex-node)
+* [Node Plugin Parameters](https://github.com/CybexDex/cybex-node-doc/wiki/Node-Plugin-Parameters)
 * [Connect to Testing Nodes](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-Testing-Nodes)
