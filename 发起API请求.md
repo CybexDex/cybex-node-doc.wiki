@@ -56,7 +56,7 @@ CYBEX节点提供了许多可以通过Websocket进行连接的API，包括：Dat
 
 ### 广播交易
 
-CYBEX原生的操作（Operations）需要通过广播的方式执行，广播操作通过broadcast_transaction完成。
+CYBEX原生的操作（Operations）需要通过广播的方式执行，广播操作通过`broadcast_transaction`完成。
 
 > void graphene::app::network_broadcast_api::broadcast_transaction(const signed_transaction &trx)
 
@@ -73,7 +73,7 @@ CYBEX原生的操作（Operations）需要通过广播的方式执行，广播�
 
 注册用户是一个常见的业务操作，我们以这个操作和JavaScript库为例，详细讲解一下广播的交易步骤。
 
-首先，判断这是一个数据修改（新增）操作，所以需要通过广播交易'broadcast_transaction'方式进行。创建账户使用的是'account_create_operation'，因此，我们通过以下方式实现：
+首先，判断这是一个数据修改（新增）操作，所以需要通过广播交易`broadcast_transaction`方式进行。创建账户使用的是`account_create_operation`，因此，我们通过以下方式实现：
 
 ```
 let tr = new TransactionBuilder(); // 构造一个交易体，TransactionBuilder可从cybexjs库中获得。
