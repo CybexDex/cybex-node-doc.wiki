@@ -1,11 +1,14 @@
 > Notes: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
 
+### Quickstart
+
+* [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
+* [Requesting API Access](https://github.com/CybexDex/cybex-node-doc/wiki/Requesting-API-Access)
+* [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
+* [Troubleshooting](https://github.com/CybexDex/cybex-node-doc/wiki/Troubleshooting)
+
 ### API Guide
 
-* Calls and Notifications
-  * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
-  * [Requesting API Access](https://github.com/CybexDex/cybex-node-doc/wiki/Requesting-API-Access)
-  * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
 * Blockchain APIs
   * Database API
     * [Objects](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
