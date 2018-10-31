@@ -5,7 +5,7 @@
 * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
 * [Requesting API Access](https://github.com/CybexDex/cybex-node-doc/wiki/Requesting-API-Access)
 * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
-* [Troubleshooting](https://github.com/CybexDex/cybex-node-doc/wiki/Troubleshooting)
+* [Frequently Asked Questions](https://github.com/CybexDex/cybex-node-doc/wiki/Frequently-Asked-Questions)
 
 ### API Guide
 
