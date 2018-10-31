@@ -17,7 +17,7 @@
      * [市场/喂价](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
      * [见证人节点](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
      * [理事会成员](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
-     * [授权和验证](https://github.com/CybexDex/cybex-node-doc/wiki/授权和验证)
+     * [授权和验证](https://github.com/CybexDex/cybex-node-doc/wiki/Authority-and-Validation)
   * [账户历史API](http://docs.bitshares.org/api/history.html)
   * [网络广播API](http://docs.bitshares.org/api/network_broadcast.html)
   * [网络节点API](http://docs.bitshares.org/api/network_node.html)
