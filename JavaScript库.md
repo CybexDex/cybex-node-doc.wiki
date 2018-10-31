@@ -154,11 +154,11 @@ Login类使用如下格式生成私钥种子
 * 本接口数据结构可查询 [https://github.com/NebulaCybexDEX/cybex-core/blob/master/libraries/chain/include/graphene/chain/protocol/account.hpp](https://github.com/NebulaCybexDEX/cybex-core/blob/master/libraries/chain/include/graphene/chain/protocol/account.hpp) 获得基本说明。
 * **fee** 所有需要广播的交易都需要缴纳手续费，也都需要该字段。消耗的手续费会部分燃烧，燃烧的手续费进入系统预算池。 
 	* `asset_id` 用来指定用来缴纳手续费的资产，默认是1.3.0，即核心资产(CYB)。
-	* `amount`用来填写缴纳手续费数量，如果填 0，则在广播时链上会自动计算最小所需的手续费金额并扣除。一旦手续费不足，交易广播会失败。如果需要在事前获取交易费细节，可以调用*database_api*中的*get\_required_fees*接口获取该交易的所需手续费。
-	
+	* `amount`用来填写缴纳手续费数量。在添加operation时，可以先将amount设为0，然后通过调用*database_api*中的*get\_required_fees*接口获取该交易所需的最低手续费。一旦手续费不足，交易广播会失败。
+
 	**注意**：
 		
-	* 手续费可以填写0或高于最低手续费的任意值，多出的手续费会被系统销毁。
+	* 手续费可以填写等于或高于最低手续费的任意值，多出的手续费会被系统销毁。
 	* 链上所有费用的计数使用整数，即*amount*形式，其价值*value*/*price*遵循`value = amount / 10^precision`的计算，*precision*为资产的精度。
 
 * **registrar/referrer** 注册人和引荐人ID，注册人用来缴纳此次注册所需的手续费，引荐人用来参与此用户未来所有操作时缴纳的手续费分红。
