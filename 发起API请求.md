@@ -110,4 +110,5 @@ tr.add_type_operation("account_create", { // 向交易中添加所需广播的�
  await tr.broadcast(); // 广播交易，异步操作
 ```  
 
+
 CYBEX原生operation的具体参数描述，请参考[相关名词解释](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX使用手册（名词解释）)
