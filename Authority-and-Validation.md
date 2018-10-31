@@ -2,7 +2,9 @@
 
 For each operation calculate the required fee in the specified asset type.
 
-`vector<fc::variant> graphene::app::database_api::get_required_fees(const vector<operation> &ops, asset_id_type id) const`
+```
+vector<fc::variant> graphene::app::database_api::get_required_fees(const vector<operation> &ops, asset_id_type id) const
+```
 
 * Parameters:
 
