@@ -17,6 +17,7 @@
     * [Markets/feeds](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/markets-feeds.md)
     * [Witnesses](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/witnesses.md)
     * [Committee members](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/committee-members.md)
+    * [Authority and validation](https://github.com/CybexDex/cybex-node-doc/wiki/Authority-and-Validation)
   * [Account History API (by Bitshares)](http://docs.bitshares.org/api/history.html)
   * [Network Broadcast API (by Bitshares)](http://docs.bitshares.org/api/network_broadcast.html)
   * [Network Nodes API (by Bitshares)](http://docs.bitshares.org/api/network_node.html)
