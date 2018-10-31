@@ -1,11 +1,14 @@
 > 说明：CYBEX基于著名的区块链解决方案BitShares及其底层的石墨烯区块链库升级扩展而来，因此，技术文档中的部分将直接引用Bitshares的现有石墨烯技术文档，所有引用内容将会直接链接至原文档并注明出处。
 
+### 快速接入
+
+* [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
+* [发起API请求](https://github.com/CybexDex/cybex-node-doc/wiki/发起API请求)
+* [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知) 
+* [常见问题](https://github.com/CybexDex/cybex-node-doc/wiki/常见问题)
+
 ### API文档
 
-* 调用及通知
-  * [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
-  * [发起API请求](https://github.com/CybexDex/cybex-node-doc/wiki/发起API请求)
-  * [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知) 
 * 区块链API
   * 数据库API
      * [对象](https://github.com/CybexDex/cybex-node-doc/blob/master/database-api/objects.md)
