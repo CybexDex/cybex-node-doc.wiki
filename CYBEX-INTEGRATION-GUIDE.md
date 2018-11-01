@@ -1,11 +1,24 @@
 > Notes: CYBEX built on and extended from the well-known BitShares and its underlying Graphene Blockchain Library. Several parts of CYBEX technical documentations will refer to the available and accessible Graphene docs. All the reference will be linked to the original articles and indicate the sources.
 
+### Development Environment
+
+* [How to Run a Node](https://github.com/CybexDex/how-to-run-cybex-node)
+* [Node Plugin Parameters](https://github.com/CybexDex/cybex-node-doc/wiki/Node-Plugin-Parameters)
+* [Connect to Testing Nodes](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-Testing-Nodes)
+
 ### Quickstart
 
 * [HTTP and Websocket Calls](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP-and-Websocket-Calls)
 * [Requesting API Access](https://github.com/CybexDex/cybex-node-doc/wiki/Requesting-API-Access)
 * [Database Notifications](https://github.com/CybexDex/cybex-node-doc/wiki/Database-Notifications)
 * [Frequently Asked Questions](https://github.com/CybexDex/cybex-node-doc/wiki/Frequently-Asked-Questions)
+
+### Libraries
+
+* Python Library
+* JavaScript Library
+  * [JavaScript Websocket Library (by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
+  * [JavaScript Library (by Bitshares)](https://github.com/bitshares/bitsharesjs)
 
 ### API Guide
 
@@ -32,16 +45,3 @@
 * [Operations](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [Core Operations (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
 * [Types](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
-
-### Libraries
-
-* Python Library
-* JavaScript Library
-  * [JavaScript Websocket Library (by Bitshares)](https://github.com/bitshares/bitsharesjs-ws)
-  * [JavaScript Library (by Bitshares)](https://github.com/bitshares/bitsharesjs)
-
-### Development Environment
-
-* [How to Run a Node](https://github.com/CybexDex/how-to-run-cybex-node)
-* [Node Plugin Parameters](https://github.com/CybexDex/cybex-node-doc/wiki/Node-Plugin-Parameters)
-* [Connect to Testing Nodes](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-Testing-Nodes)
