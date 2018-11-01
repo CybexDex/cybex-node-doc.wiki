@@ -1,11 +1,22 @@
 > 说明：CYBEX基于著名的区块链解决方案BitShares及其底层的石墨烯区块链库升级扩展而来，因此，技术文档中的部分将直接引用Bitshares的现有石墨烯技术文档，所有引用内容将会直接链接至原文档并注明出处。
 
+### 开发环境
+
+* [如何搭建节点](https://github.com/CybexDex/how-to-run-cybex-node)
+* [节点插件介绍](https://github.com/CybexDex/cybex-node-doc/wiki/节点插件参数介绍)
+* [连接测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
+
 ### 快速接入
 
 * [HTTP及Websocket调用](https://github.com/CybexDex/cybex-node-doc/wiki/HTTP及Websocket调用)
 * [发起API请求](https://github.com/CybexDex/cybex-node-doc/wiki/发起API请求)
 * [数据库通知](https://github.com/CybexDex/cybex-node-doc/wiki/数据库通知) 
 * [常见问题](https://github.com/CybexDex/cybex-node-doc/wiki/常见问题)
+
+### 使用辅助库
+
+* [Python库](https://github.com/CybexDex/cybex-node-doc/tree/master/transaction/python)
+* [JavaScript库](https://github.com/CybexDex/cybex-node-doc/wiki/JavaScript库)
 
 ### API文档
 
@@ -32,14 +43,3 @@
 * [操作结构](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/operations.js)
   * [常用操作 (by Bitshares)](https://bitshares.org/doxygen/group__operations.html)
 * [数据类型](https://github.com/CybexDex/cybexjs/blob/master/serializer/src/types.js)
-
-### 辅助库
-
-* [Python库](https://github.com/CybexDex/cybex-node-doc/tree/master/transaction/python)
-* [JavaScript库](https://github.com/CybexDex/cybex-node-doc/wiki/JavaScript库)
-
-### 开发环境
-
-* [如何搭建节点](https://github.com/CybexDex/how-to-run-cybex-node)
-* [节点插件介绍](https://github.com/CybexDex/cybex-node-doc/wiki/节点插件参数介绍)
-* [连接测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
