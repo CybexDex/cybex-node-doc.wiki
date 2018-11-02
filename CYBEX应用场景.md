@@ -8,5 +8,5 @@
 ### 加密数字资产借贷
 CYBEX与拓链的冷热钱包产品为数字资产托管提供一站式解决方案
 * [资产托管方案](https://github.com/CybexDex/cybex-node-doc/wiki/资产托管方案)
-* [开发指南](https://github.com/CybexDex/cybex-node-doc/wiki/开发指南)
+* [集成CYBEX网关](https://github.com/CybexDex/cybex-node-doc/wiki/集成CYBEX网关)
 * [相关手续费](https://github.com/CybexDex/cybex-node-doc/wiki/相关手续费)
