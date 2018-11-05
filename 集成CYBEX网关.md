@@ -48,10 +48,12 @@ JavaScript：[https://github.com/CybexDex/cybex-node-doc/wiki/JavaScript库](htt
 
 其中，提现操作的memo需要遵循以下格式：
 
-> export const WITHDRAW_MEMO_PATTERN = new RegExp(
->     `^withdraw\:${APP_ID}\:(${supportedAssets})\:(.*)$`,
->     "i"
-> );
+```
+export const WITHDRAW_MEMO_PATTERN = new RegExp(
+    `^withdraw\:${APP_ID}\:(${supportedAssets})\:(.*)$`,
+    "i"
+);
+```
 
 **memo示例：**
 
