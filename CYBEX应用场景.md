@@ -3,7 +3,7 @@
 ### 已发行通证的项目
 接入CYBEX网络并通过DEX交易所提升自身流动性
 * [成为CYBEX网关](https://github.com/CybexDex/cybex-node-doc/wiki/成为CYBEX网关)
-* [搭建网关](https://github.com/CybexDex/cybex-node-doc/wiki/搭建网关)
+* [搭建网关](https://github.com/CybexDex/cybex-node-doc/wiki/搭建CYBEX网关)
 
 ### 加密数字资产借贷
 CYBEX与拓链的冷热钱包产品为数字资产托管提供一站式解决方案
