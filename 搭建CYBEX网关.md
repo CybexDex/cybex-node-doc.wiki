@@ -61,13 +61,25 @@
 
 | **参数** | **类型** | **必填** | **描述** | **示例** |
 | --- | --- | --- | --- | --- |
-| base |  | Y |  |  |
-| amount | bool | Y | 汇率计算的分母 | 10 |
-| quote |  | Y | 基准资产ID，通常设置为CYBEX的核心资产，即CYB | 1.3.0 |
-| amount | bool | Y | 汇率计算的分子 | 10 |
-| asset_id | bool | Y | 新建资产ID，即当前资产的ID | 1.3.0 |
+| base | asset | Y |  |  |
+| amount | share_type | Y | 汇率计算的分母 | 10 |
+| asset_id | asset_id_type | Y | 基准资产ID，通常设置为CYBEX的核心资产，即CYB | 1.3.0 |
+| quote | asset | Y |  |  |
+| amount | share_type | Y | 汇率计算的分子 | 10 |
+| asset_id | asset_id_type | Y | 新建资产ID，即当前资产的ID | 1.3.0 |
 
 ### 发行资产
+
+创建CYBEX内盘IOU后，需要通过[asset_issue](https://bitshares.org/doxygen/structgraphene_1_1chain_1_1asset__issue__operation.html)操作进行资产发行，操作说明如下：
+
+| **参数** | **类型** | **必填** | **描述** | **示例** |
+| --- | --- | --- | --- | --- |
+| fee | asset | Y | 手续费 |  |
+| issuer | account_id_type | Y | 资产发行人账户ID |  |
+| asset_to_issue | asset | Y | 发行的资产（包含数量、资产ID） |  |
+| issue_to_account | account_id_type  | Y | 发行资产的初始归集账户，即操作执行后，本次发行的资产会由哪个账户持有。一般来说，由于网关负责承兑资产，内盘IOU的初始归集账户为网关账户 |  |
+| memo | memo_data | N | 备注 |  |
+| extensions | extensions_type | N | 扩展字段 |  |
 
 ### 普通转账
 
