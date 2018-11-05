@@ -69,82 +69,9 @@
 | amount | share_type | Y | 汇率计算的分子 | 10 |
 | asset_id | asset_id_type | Y | 新建资产ID，即当前资产的ID | 1.3.0 |
 
-**python示例**
+**Python示例**
 
-```
-from grapheneapi import GrapheneClient
-import json
-
-perm = {}
-perm["charge_market_fee"] = 0x01
-perm["white_list"] = 0x02
-perm["override_authority"] = 0x04
-perm["transfer_restricted"] = 0x08
-perm["disable_force_settle"] = 0x10
-perm["global_settle"] = 0x20
-perm["disable_confidential"] = 0x40
-perm["witness_fed_asset"] = 0x80
-perm["committee_fed_asset"] = 0x100
-
-class Config():
-    wallet_host           = "localhost"
-    wallet_port           = 8092
-    wallet_user           = ""
-    wallet_password       = ""
-
-if __name__ == '__main__':
-    graphene = GrapheneClient(Config)
-
-    permissions = {"charge_market_fee" : True,
-                   "white_list" : True,
-                   "override_authority" : True,
-                   "transfer_restricted" : True,
-                   "disable_force_settle" : True,
-                   "global_settle" : True,
-                   "disable_confidential" : True,
-                   "witness_fed_asset" : True,
-                   "committee_fed_asset" : True,
-                   }
-    flags       = {"charge_market_fee" : False,
-                   "white_list" : False,
-                   "override_authority" : False,
-                   "transfer_restricted" : False,
-                   "disable_force_settle" : False,
-                   "global_settle" : False,
-                   "disable_confidential" : False,
-                   "witness_fed_asset" : False,
-                   "committee_fed_asset" : False,
-                   }
-    permissions_int = 0
-    for p in permissions :
-        if permissions[p]:
-            permissions_int += perm[p]
-    flags_int = 0
-    for p in permissions :
-        if flags[p]:
-            flags_int += perm[p]
-    options = {"max_supply" : 10000,
-               "market_fee_percent" : 0,
-               "max_market_fee" : 0,
-               "issuer_permissions" : permissions_int,
-               "flags" : flags_int,
-               "core_exchange_rate" : {
-                   "base": {
-                       "amount": 10,
-                       "asset_id": "1.3.0"},
-                   "quote": {
-                       "amount": 10,
-                       "asset_id": "1.3.1"}},
-               "whitelist_authorities" : [],
-               "blacklist_authorities" : [],
-               "whitelist_markets" : [],
-               "blacklist_markets" : [],
-               "description" : "My fancy description"
-               }
-
-    tx = graphene.rpc.create_asset("nathan", "SYMBOL", 3, options, {}, True)
-    print(json.dumps(tx, indent=4))
-```
+https://github.com/CybexDex/cybex-node-doc/blob/master/transaction/python/advanced/create_asset.md
 
 ### 发行资产
 
@@ -185,3 +112,5 @@ if __name__ == '__main__':
 用户（包括网关账户）可以通过CYBEX前端页面或者水龙头服务进行CYBEX账户注册，也可以由网关获取前置应用场景的信息，代用户完成账户注册。
 
 CYBEX为所有第三方提供了一个公共的[水龙头服务模板](https://github.com/CybexDex/CybexFaucet)，第三方可以选择直接使用公共水龙头，或者参考该模板的实现方式，基于前置应用加入自定义的逻辑。
+
+> 注意：使用水龙头服务中，填写的“注册人”账户需要成为[CYBEX终生会员](https://github.com/CybexDex/cybex-node-doc/wiki/会员等级)，目前CYBEX终生会员的手续费为1000CYB。
