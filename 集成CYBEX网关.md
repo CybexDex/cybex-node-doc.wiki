@@ -3,12 +3,12 @@
 
 ### API文档
 
-**1.3 创建CYBEX账户（水龙头服务提供）**
+**1.3 创建CYBEX账户（水龙头服务提供）**    
 **1.6 查询账户创建结果（水龙头服务提供）**
 
 水龙头服务API接口：[https://github.com/CybexDex/CybexFaucet](https://github.com/CybexDex/CybexFaucet)
 
-**2.2 获取充值地址（网关提供）**
+**2.2 获取充值地址（网关提供）**    
 **2.5 & 6.7 查询转账结果（网关提供）**
 
 网关服务API接口：[https://github.com/CybexDex/cybex-node-doc/wiki/网关API接口](https://github.com/CybexDex/cybex-node-doc/wiki/网关API接口)
