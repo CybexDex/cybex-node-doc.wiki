@@ -9,4 +9,5 @@
 CYBEX与拓链的冷热钱包产品为数字资产托管提供一站式解决方案
 * [资产托管方案](https://github.com/CybexDex/cybex-node-doc/wiki/资产托管方案)
 * [网关交互流程](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX网关交互流程)
+* [网关API接口]((https://github.com/CybexDex/cybex-node-doc/wiki/网关API接口)
 * [手续费说明](https://github.com/CybexDex/cybex-node-doc/wiki/相关手续费)
