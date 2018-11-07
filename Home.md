@@ -42,7 +42,7 @@ CYBEX provides solutions for the banks, exchanges and merchants in the network. 
 Every CYBEX shareholder can apply for [budget items](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Units) no matter whether you are a developer or not.
 
 * [预算项目申请指南](https://github.com/CybexDex/cybex-node-doc/blob/master/预算项目申请指南.pdf)
-* [How to apply for budget items](https://github.com/CybexDex/cybex-node-doc/wiki/How-to-apply-for-budget items])
+* [How to apply for budget items](https://github.com/CybexDex/cybex-node-doc/wiki/How-to-apply-for-budget items)
   
 * [预算项目申请表](https://github.com/CybexDex/cybex-node-doc/wiki/预算项目申请表)
 * [Budget Items Application Template](https://github.com/CybexDex/cybex-node-doc/wiki/Budget-Items-Application-Template)
