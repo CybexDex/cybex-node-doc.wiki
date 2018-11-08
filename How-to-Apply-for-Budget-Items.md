@@ -17,9 +17,9 @@ For members of the CYBEX community, the procedure for applying for a "budget ite
 
 ### **1. Buy Lifetime Membership**
 
-![图片](https://images-cdn.shimo.im/1xIwRtWTa34q1YZu/图片.png!thumbnail)
-
 CYBEX members should register on dex.cybex.io and upgrade to a lifetime member at first. 
+
+![图片](https://images-cdn.shimo.im/1xIwRtWTa34q1YZu/图片.png!thumbnail)
 
 You can find the "BUY LIFETIME SUBSCRIPTION" button in the ACCOUNT tab. It will cost 1,000 CYB to buy this membership currently.
 
