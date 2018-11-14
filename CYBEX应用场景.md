@@ -13,4 +13,4 @@ CYBEX与拓链的冷热钱包产品为数字资产托管提供一站式解决方
 
 ### 运营见证人节点
 运营及维护CYBEX见证人节点获得收益
-* [CYBEX节点运维](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX节点运维)
+* [运营CYBEX见证人节点](https://github.com/CybexDex/cybex-node-doc/wiki/运营CYBEX见证人节点)
