@@ -37,6 +37,8 @@
   * [网络节点API](http://docs.bitshares.org/api/network_node.html)
 * 区块对象及标识
   * [对象及ID](https://github.com/CybexDex/cybex-node-doc/wiki/区块链对象及ID)
+* ROME（实时交易引擎）
+  * [REST API](https://www.bitmex.com/api/explorer/)
 
 ### 操作结构及类型
 
