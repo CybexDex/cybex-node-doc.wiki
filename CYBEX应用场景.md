@@ -14,3 +14,7 @@ CYBEX与拓链的冷热钱包产品为数字资产托管提供一站式解决方
 ### 运营见证人节点
 运营及维护CYBEX见证人节点获得收益
 * [运营CYBEX见证人节点](https://github.com/CybexDex/cybex-node-doc/wiki/运营CYBEX见证人节点)
+
+### 交易机器人
+通过自动交易程序实现自动挂单、撤单等交易市场操作
+* [创建自动交易程序](https://github.com/CybexDex/cybex-node-doc/wiki/创建自动交易程序)
