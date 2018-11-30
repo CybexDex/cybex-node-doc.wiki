@@ -7,3 +7,7 @@ Interact with CYBEX network and make use of DEX to increase liquidity
 ### Run a Witness Node
 Make a profit from CYBEX witness nodes operation and maintenance.
 * [Witness Node Operation](https://github.com/CybexDex/cybex-node-doc/wiki/Witness-Node-Operation)
+
+### Trading Robots
+Place orders, cancel orders automatically by running auto trading program.
+* [Create Automatic Trading Program](https://github.com/CybexDex/cybex-node-doc/wiki/Automatic-Trading-Program-Operation-Manual)
