@@ -1,3 +1,59 @@
+### How to Switch a Witness Account
+
+1. generate block signing key pair using "get_dev_key" tool
+```
+./get_dev_key `cat /dev/urandom | head -100 | md5sum | awk '{print }'` `cat /dev/urandom | head -100 | md5sum | awk '{print }'`
+```
+**e.g.**    
+ 
+block signing pubkey  = CYB6G3aAaCDb8XdyhZwgd7erfJsFYFm6j2gPQDfaN9hbWQ857Y4wE
+block signing privkey = 5JNfT6AUXqYobmiN32Exv3PLR5Z5pMDy3rj1gdNNQYdFuFYu1qt
+
+2. update your account to lifetime member
+open web wallet->account->membership->buy lifetime subscription
+
+3. create witness account using "cli_wallet" tool
+
+* start cli_wallet and set password
+```
+[PROMPT]$ ./cli_wallet -w empty_wallet.json
+new >>> set_password 123456
+locked >>> unlock 123456
+unlocked >>>
+```
+
+* import active private key of you cybex account (notice: active private key can be access from web wallet->account->permissions->active_permissions)
+```
+unlocked >>> import_key $ACCOUNT_NAME $ACCOUNT_ACTIVE_PRIV_KEY
+```
+
+* create witness account
+```
+unlocked >>> create_witness $ACCOUNT_NAME "$YOUR_URL" true
+```
+
+* update your new witness account with block signing public key(notice: public key is prefixed with CYB)
+```
+unlocked >>> update_witness $ACCOUNT_NAME "$YOUR_URL" $BLOCK_SIGNING_PUBKEY true
+```
+
+4. query your newly created witness id from fullnode(witness id is "1.6.X")
+```
+curl --data '{"jsonrpc": "2.0", "method": "lookup_witness_accounts", "params": ["$owner account name", 1], "id": 1}' $FULLNODE_URL
+```
+you will get result in format: 
+```
+{"id":1,"jsonrpc":"2.0","result":[["$YOUR_ACCOUNT_NAME","$YOUR_WITNESS_ID"]]}
+```
+
+5. configure your witness-id and private-key in data/config.ini file
+```
+witness-id = "1.6.X" 
+private-key = ["$BLOCK_SIGNING_PUBKEY", "$BLOCK_SIGNING_PRIVKEY"]
+```
+
+6. collect votes from CYB holders to be a witness account
+
 ### Environment Configuration
 * 4 Core CPU or above
 * 16G Memory or above
@@ -78,7 +134,7 @@ ${CYBEX_ROOT}/bin/cq_sync_server ${CYBEX_ROOT}/config/cq/server.xml
 ${CYBEX_ROOT}/bin/cq_sync_client ${CYBEX_ROOT}/config/cq/client.xml
 ```
 
-### daily restart operation
+### Daily restart operation
 cq need to be restarted everyday, and the operation is recommended to be triggered by Crontab.
 the operation must be executed after UTC 00:00:00.
 
