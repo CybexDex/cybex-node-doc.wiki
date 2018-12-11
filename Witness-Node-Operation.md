@@ -2,6 +2,7 @@
 1.1 Generate block signing key pair using "get_dev_key" tool
 ```Bash
 ./get_dev_key `cat /dev/urandom | head -100 | md5sum | awk '{print }'` `cat /dev/urandom | head -100 | md5sum | awk '{print }'`
+# get_dev_key can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/get_dev_key
 # for example:
 #block signing pubkey  = CYB6G3aAaCDb8XdyhZwgd7erfJsFYFm6j2gPQDfaN9hbWQ857Y4wE
 #block signing privkey = 5JNfT6AUXqYobmiN32Exv3PLR5Z5pMDy3rj1gdNNQYdFuFYu1qt
@@ -12,6 +13,22 @@
 open web wallet->account->membership->buy lifetime subscription
 ```
 1.3 Create witness account using "cli_wallet" tool
+here is an example of empty_wallet.json of cybex main chain, you may set chain_id and ws_server
+```Json
+{
+  "chain_id": "90be01e82b981c8f201c9a78a3d31f655743b29ff3274727b1439b093d04aa23",
+  "my_accounts": [],
+  "cipher_keys": "",
+  "extra_keys": [],
+  "pending_account_registrations": [],
+  "pending_witness_registrations": [],
+  "labeled_keys": [],
+  "blind_receipts": [],
+  "ws_server": "wss://shanghai.51nebula.com",
+  "ws_user": "",
+  "ws_password": ""
+}
+```
 ```Bash
 # start cli_wallet and set password
 # cli_wallet can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/cli_wallet
