@@ -1,72 +1,47 @@
-### How to Switch a Witness Account
-
-1. generate block signing key pair using "get_dev_key" tool
-```
+# 1. Prepare your witness account
+1.1 Generate block signing key pair using "get_dev_key" tool
+```Bash
 ./get_dev_key `cat /dev/urandom | head -100 | md5sum | awk '{print }'` `cat /dev/urandom | head -100 | md5sum | awk '{print }'`
+# for example:
+#block signing pubkey  = CYB6G3aAaCDb8XdyhZwgd7erfJsFYFm6j2gPQDfaN9hbWQ857Y4wE
+#block signing privkey = 5JNfT6AUXqYobmiN32Exv3PLR5Z5pMDy3rj1gdNNQYdFuFYu1qt
+# signing key will be used in step 1.3 and 2.2, please hold them carefully
 ```
-**e.g.**    
- 
-block signing pubkey  = CYB6G3aAaCDb8XdyhZwgd7erfJsFYFm6j2gPQDfaN9hbWQ857Y4wE
-block signing privkey = 5JNfT6AUXqYobmiN32Exv3PLR5Z5pMDy3rj1gdNNQYdFuFYu1qt
-
-2. update your account to lifetime member
+1.2 Update your account to lifetime member
+```
 open web wallet->account->membership->buy lifetime subscription
-
-3. create witness account using "cli_wallet" tool
-
-* start cli_wallet and set password
 ```
+1.3 Create witness account using "cli_wallet" tool
+```Bash
+# start cli_wallet and set password
 [PROMPT]$ ./cli_wallet -w empty_wallet.json
 new >>> set_password 123456
 locked >>> unlock 123456
 unlocked >>>
-```
-
-* import active private key of you cybex account (notice: active private key can be access from web wallet->account->permissions->active_permissions)
-```
+# import active private key of you cybex account (notice: active private key can be access from web wallet->account->permissions->active_permissions)
 unlocked >>> import_key $ACCOUNT_NAME $ACCOUNT_ACTIVE_PRIV_KEY
-```
-
-* create witness account
-```
+# create witness account
 unlocked >>> create_witness $ACCOUNT_NAME "$YOUR_URL" true
-```
-
-* update your new witness account with block signing public key(notice: public key is prefixed with CYB)
-```
+# update your new witness account with block signing public key(notice: public key is prefixed with CYB)
 unlocked >>> update_witness $ACCOUNT_NAME "$YOUR_URL" $BLOCK_SIGNING_PUBKEY true
 ```
+1.4 Collect votes from CYB holders to be a witness account
 
-4. query your newly created witness id from fullnode(witness id is "1.6.X")
+# 2.Environment Configuration
+2.1 Hardware prerequisities
 ```
-curl --data '{"jsonrpc": "2.0", "method": "lookup_witness_accounts", "params": ["$owner account name", 1], "id": 1}' $FULLNODE_URL
-```
-you will get result in format: 
-```
-{"id":1,"jsonrpc":"2.0","result":[["$YOUR_ACCOUNT_NAME","$YOUR_WITNESS_ID"]]}
-```
-
-5. configure your witness-id and private-key in data/config.ini file
-```
-witness-id = "1.6.X" 
-private-key = ["$BLOCK_SIGNING_PUBKEY", "$BLOCK_SIGNING_PRIVKEY"]
-```
-
-6. collect votes from CYB holders to be a witness account
-
-### Environment Configuration
 * 4 Core CPU or above
 * 16G Memory or above
 * 500G Storage or above
 * 10Mbit/s bandwidth or above
 * Linux OS（Ubuntu is recommended）
-* Base Lib
+* Required libraries
   * libcurl
   * libssl
   * openssl
   * libcrypto
-
-### Deploy and start configuration
+```
+2.2 Deploy and configuration
 ```Bash
 # Create running directory
 mkdir cybex; cd cybex
@@ -86,7 +61,12 @@ wget https://raw.githubusercontent.com/CybexDEX/how-to-run-cybex-node/master/mai
 mkdir -p ${CYBEX_ROOT}/data
 wget https://raw.githubusercontent.com/CybexDEX/how-to-run-cybex-node/master/mainchain/config.ini -O ${CYBEX_ROOT}/data/config.ini
 
-# update the config file, input the witness-id and private key
+# query your witness-id
+curl --data '{"jsonrpc": "2.0", "method": "lookup_witness_accounts", "params": ["$owner account name", 1], "id": 1}' $FULLNODE_URL
+# you will get result in format: 
+#{"id":1,"jsonrpc":"2.0","result":[["$YOUR_ACCOUNT_NAME","$YOUR_WITNESS_ID"]]}
+
+# update the config file, input the witness-id and private key(from step 1.1)
 # add or uncomment these two lines
 # witness-id = "1.6.X"
 # private-key = ["your-signing-pubkey-in-base58-format", "your-signing-privkey-in-wif-format"]
@@ -122,8 +102,10 @@ mkdir -p ${CYBEX_ROOT}/daily/${TODAY}/wn_in_temp
 mkdir -p ${CYBEX_ROOT}/daily/${TODAY}/logs
 ```
 
-### Start witness_node and cq
+# 3.Start witness_node and cq
 ```Bash
+export TODAY=`date -u +"%Y%m%d"`
+
 # Start witness_node
 ${CYBEX_ROOT}/bin/witness_node --data-dir=${CYBEX_ROOT}/data --out-dir=${CYBEX_ROOT}/daily/${TODAY}/wn_out --in-dir=${CYBEX_ROOT}/daily/${TODAY}/wn_in --genesis-json=${CYBEX_ROOT}/genesis.json --plugins "witness"
 
@@ -134,7 +116,7 @@ ${CYBEX_ROOT}/bin/cq_sync_server ${CYBEX_ROOT}/config/cq/server.xml
 ${CYBEX_ROOT}/bin/cq_sync_client ${CYBEX_ROOT}/config/cq/client.xml
 ```
 
-### Daily restart operation
+# 4.Daily operation
 cq need to be restarted everyday, and the operation is recommended to be triggered by Crontab.
 the operation must be executed after UTC 00:00:00.
 
@@ -169,25 +151,25 @@ nohup ${CYBEX_ROOT}/bin/cq_sync_client ${CYBEX_ROOT}/config/cq/client.xml \
 
 
 
-### Node upgrade
+# 5.Node upgrade
 need to cooperate with community when the chain (node) plans to upgrade.
 
-### Daily work
+# 6.Monitoring(optional)
 Monitor blockchain
 * download zabbix_install.sh
 * run zabbix_install.sh
 
-### Maintenance and update
-* stop cq和witnessnode 
+# 7.Maintenance and update
+* stop cq and witnessnode 
 * update the program
-* start cq和witnessnode
+* start cq and witnessnode
 * status checking and data checking
 
-### Security
+# 8.Security(Needed for main chain)
 * open 5000 port to all witness node
 * open CQ port to ROME Server
 * close all other ports
 
-### Cloud Service Recommendation
+# 9.Cloud Service Recommendation
 * Chinese Mainland : Alibaba Cloud
 * Other areas: AWS
