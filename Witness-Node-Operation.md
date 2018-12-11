@@ -14,6 +14,7 @@ open web wallet->account->membership->buy lifetime subscription
 1.3 Create witness account using "cli_wallet" tool
 ```Bash
 # start cli_wallet and set password
+# cli_wallet can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/cli_wallet
 [PROMPT]$ ./cli_wallet -w empty_wallet.json
 new >>> set_password 123456
 locked >>> unlock 123456
