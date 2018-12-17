@@ -25,7 +25,15 @@ CYBEX provides the following supports for developers：
 * **服务保障**：丰富的技术和产品文档，高效的在线技术咨询支持
 * **Services**: Technical documentation, online support and training.
 
+### CYBEX合作伙伴计划（CYBEX PARTNERS PROGRAM）
 
+我们诚邀您加入CYBEX合作伙伴计划，CYBEX将为您商业模式的带来更多创新与价值。
+
+Welcome to the next generation ecosystem of blockchain. Let's achieve new levels of success.
+
+更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pptx)
+
+Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pptx)
 
 ### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
 
