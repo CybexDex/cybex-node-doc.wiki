@@ -31,9 +31,9 @@ CYBEX provides the following supports for developers：
 
 Welcome to the next generation ecosystem of blockchain. Let's achieve new levels of success.
 
-更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pptx)
+更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
 
-Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pptx)
+Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
 
 ### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
 
