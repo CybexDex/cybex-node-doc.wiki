@@ -1,4 +1,4 @@
-### CYBEX开发者社区概述（CYBEX DEVELOPERS OVERVIEW）
+### CYBEX开放平台（CYBEX OPEN PLATFORM）
 
 欢迎你使用CYBEX开放平台提供的开发服务！
 
@@ -11,6 +11,33 @@ CYBEX Developers is an open-source blockchain community. It provides developers 
 除此之外，如果您认同CYBEX公链背后的共识机制，希望通过区块链技术为传统互联网行业技术革新做出贡献。CYBEX将真挚地邀请您成为CYBEX全球开发者社区的一员，并且参与CYBEX公链的治理、建设和运营。
 
 Moreover, if you agree with the DPoS consensus behind CYBEX public blockchain and look to extend the innovation of the blockchain to all industries that rely upon the internet to provide their services. The CYBEX is inviting you to join the global community of developers who all share the same goal of participating and contributing in CYBEX blockchain governance, creation and operation. 
+
+
+### CYBEX合作伙伴计划（CYBEX PARTNERS PROGRAM）
+
+CYBEX将为生态社区中的银行、交易所和其他金融服务平台提供定制化的解决方案，同时帮助他们完成金融基础设施建设，以便他们更好地服务于终端客户。我们诚邀您加入CYBEX合作伙伴计划，CYBEX将为您商业模式的带来更多创新与价值。
+
+CYBEX provides solutions for the banks, exchanges and merchants in the network. Under the help of decentralized technology and CYBEX financial infrastructure, business enterprises will provide their customers with better services.Welcome to the next generation ecosystem of blockchain. Let's achieve new levels of success.
+
+更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
+
+Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
+
+
+### CYBEX新一代实时交易引擎（Realtime Order Matching Environment）
+
+#### 什么是ROME？(What is ROME?)
+
+ROME，全称为Realtime Order Matching Environment，是Cybex团队精心设计和开发的基于区块链的实时交易系统。在确保区块链的安全和公平性的前提下，ROME提供了实时的行情数据，最快的下单撤单确认以及撮合成交通知。这一切让CYBEX的交易性能达到了行业最高标准，和中心化交易所（币安、Bitmex等）站在了同一水平线上。
+
+ROME, Realtime Order Matching Environment, is a next generation blockchain-based real time trading system which is desinged and developed by CYBEX team. On the promise of safety and fairness of blockchain, ROME provides the realtime market data, the fastest order confirmation and matching notificaiton. All these highlights make CYBEX DEX trading performance meets the highest standards of industry and shows good experince as top centralized exchanges such as Binance, Bitmex. 
+
+了解更多ROME相关信息 (Get more information about ROME)：[CYBEX实时交易环境](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX实时交易环境)
+
+
+### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
+
+#### 开发资源 (Development Resources)
 
 CYBEX为开发者提供以下帮助：
 
@@ -25,25 +52,7 @@ CYBEX provides the following supports for developers：
 * **服务保障**：丰富的技术和产品文档，高效的在线技术咨询支持
 * **Services**: Technical documentation, online support and training.
 
-### CYBEX合作伙伴计划（CYBEX PARTNERS PROGRAM）
-
-我们诚邀您加入CYBEX合作伙伴计划，CYBEX将为您商业模式的带来更多创新与价值。
-
-Welcome to the next generation ecosystem of blockchain. Let's achieve new levels of success.
-
-更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
-
-Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
-
-### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
-
-#### 商业合作（Business Cooperation）
-
-CYBEX将为生态社区中的银行、交易所和其他金融服务平台提供定制化的解决方案，同时帮助他们完成金融基础设施建设，以便他们更好地服务于终端客户。
-
-CYBEX provides solutions for the banks, exchanges and merchants in the network. Under the help of decentralized technology and CYBEX financial infrastructure, business enterprises will provide their customers with better services.
-
-#### CYB持有人（CYBEX Shareholders）
+#### 预算项目（Budget Items）
 
 已经是CYBEX社区成员的股东（无论是否是开发者）都可以基于自身能力申请CYBEX[预算项目](https://github.com/CybexDex/cybex-node-doc/wiki/区块链组件)。
 
