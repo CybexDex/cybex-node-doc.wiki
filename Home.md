@@ -19,9 +19,7 @@ CYBEX将为生态社区中的银行、交易所和其他金融服务平台提供
 
 CYBEX provides solutions for the banks, exchanges and merchants in the network. Under the help of decentralized technology and CYBEX financial infrastructure, business enterprises will provide their customers with better services.Welcome to the next generation ecosystem of blockchain. Let's achieve new levels of success.
 
-更多信息请访问：[CYBEX合作伙伴计划](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
-
-Learn More: [CYBEX Partners Program](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
+更多信息请访问 (Learn More)：[CYBEX合作伙伴计划 (CYBEX Partners Program)](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex%20Partners%20Program%20v2.1.pdf)
 
 
 ### CYBEX新一代实时交易引擎（Realtime Order Matching Environment）
@@ -32,7 +30,7 @@ ROME，全称为Realtime Order Matching Environment，是Cybex团队精心设计
 
 ROME, Realtime Order Matching Environment, is a next generation blockchain-based real time trading system which is desinged and developed by CYBEX team. On the promise of safety and fairness of blockchain, ROME provides the realtime market data, the fastest order confirmation and matching notificaiton. All these highlights make CYBEX DEX trading performance meets the highest standards of industry and shows good experince as top centralized exchanges such as Binance, Bitmex. 
 
-了解更多ROME相关信息 (Get more information about ROME)：[CYBEX实时交易环境](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX实时交易环境)
+了解更多ROME相关信息 (Get more information about ROME)：[CYBEX实时交易环境 (CYBEX ROME Introduction)](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX实时交易环境)
 
 
 ### CYBEX开发者社区的优势（Benefits of Being CYBEX Developers）
