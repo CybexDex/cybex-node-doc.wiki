@@ -4,6 +4,7 @@
 * [Consensus Technology](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Consensus-Technology)
 * [Decentralized Autonomous Companies](https://github.com/CybexDex/cybex-node-doc/wiki/Decentralized-Autonomous-Companies)
 * [Base Token](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Base-Token)
+  * [CYB Token Flow](https://github.com/CybexDex/cybex-node-doc/blob/master/CYB%20token%20flow%20introduction.pdf)
 * [Blockchain Units](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
   * [Shareholders](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
   * [Committee](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Blockchain-Units)
