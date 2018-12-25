@@ -4,6 +4,7 @@
 * [共识机制](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/共识机制)
 * [去中心化自治机构](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/去中心化自治机构)
 * [基础通证](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/基础通证)
+  * [CYB流转图示](https://github.com/CybexDex/cybex-node-doc/blob/master/CYB%20token%20flow%20introduction.pdf)
 * [区块链组件](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链组件)
   * [股东]( https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链组件)
   * [理事会]( https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/区块链组件)
