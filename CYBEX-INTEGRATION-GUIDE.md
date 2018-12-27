@@ -40,7 +40,7 @@
 * Blockchain Objects and Identifiers
   * [Objects and IDs](https://github.com/CybexDex/cybex-node-doc/wiki/Blockchain-Objects-and-Identifiers)
 * ROME (Realtime Order Matching Engine)
-  * [REST API](https://www.bitmex.com/api/explorer/)
+  * [ROME API](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX-ROME-API)
 
 ### Operations and Types
 
