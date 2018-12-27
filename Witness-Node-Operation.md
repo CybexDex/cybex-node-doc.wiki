@@ -1,7 +1,7 @@
 # 1. Prepare your witness account
 1.1 Generate block signing key pair using "get_dev_key" tool
 ```Bash
-./get_dev_key `cat /dev/urandom | head -100 | md5sum | awk '{print }'` `cat /dev/urandom | head -100 | md5sum | awk '{print }'`
+./get_dev_key `cat /dev/urandom | head -100 | md5sum | awk '{print $1}'` `cat /dev/urandom | head -100 | md5sum | awk '{print $1}'`
 # get_dev_key can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/get_dev_key
 # for example:
 #block signing pubkey  = CYB6G3aAaCDb8XdyhZwgd7erfJsFYFm6j2gPQDfaN9hbWQ857Y4wE
