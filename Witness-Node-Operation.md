@@ -12,7 +12,7 @@
 ```
 open web wallet->account->membership->buy lifetime subscription
 ```
-1.3 Prepare empty_wallet.json file and create witness account using "cli_wallet" tool
+1.3 Prepare empty_wallet.json file and create witness account using "cli_wallet" tool  
 Here is an example of empty_wallet.json of cybex main chain. Set chain_id and ws_server if you connect to other chains.
 ```Json
 {
