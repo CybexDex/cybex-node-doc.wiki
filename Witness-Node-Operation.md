@@ -12,22 +12,8 @@
 ```
 open web wallet->account->membership->buy lifetime subscription
 ```
-1.3 Create witness account using "cli_wallet" tool
-```Bash
-# start cli_wallet and set password
-# cli_wallet can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/cli_wallet
-[PROMPT]$ ./cli_wallet -w empty_wallet.json
-new >>> set_password 123456
-locked >>> unlock 123456
-unlocked >>>
-# import active private key of you cybex account (notice: active private key can be access from web wallet->account->permissions->active_permissions)
-unlocked >>> import_key $ACCOUNT_NAME $ACCOUNT_ACTIVE_PRIV_KEY
-# create witness account
-unlocked >>> create_witness $ACCOUNT_NAME "$YOUR_URL" true
-# update your new witness account with block signing public key(notice: public key is prefixed with CYB)
-unlocked >>> update_witness $ACCOUNT_NAME "$YOUR_URL" $BLOCK_SIGNING_PUBKEY true
-```
-here is an example of empty_wallet.json of cybex main chain, you may set chain_id and ws_server
+1.3 Prepare empty_wallet.json file and create witness account using "cli_wallet" tool
+Here is an example of empty_wallet.json of cybex main chain. Set chain_id and ws_server if you connect to other chains.
 ```Json
 {
   "chain_id": "90be01e82b981c8f201c9a78a3d31f655743b29ff3274727b1439b093d04aa23",
@@ -42,6 +28,20 @@ here is an example of empty_wallet.json of cybex main chain, you may set chain_i
   "ws_user": "",
   "ws_password": ""
 }
+```
+```Bash
+# start cli_wallet and set password
+# cli_wallet can be downloaded from https://github.com/CybexDEX/how-to-run-cybex-node/raw/master/bin/cli_wallet
+[PROMPT]$ ./cli_wallet -w empty_wallet.json
+new >>> set_password 123456
+locked >>> unlock 123456
+unlocked >>>
+# import active private key of you cybex account (notice: active private key can be access from web wallet->account->permissions->active_permissions)
+unlocked >>> import_key $ACCOUNT_NAME $ACCOUNT_ACTIVE_PRIV_KEY
+# create witness account
+unlocked >>> create_witness $ACCOUNT_NAME "$YOUR_URL" true
+# update your new witness account with block signing public key(notice: public key is prefixed with CYB)
+unlocked >>> update_witness $ACCOUNT_NAME "$YOUR_URL" $BLOCK_SIGNING_PUBKEY true
 ```
 1.4 Collect votes from CYB holders to be a witness account
 
