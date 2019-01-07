@@ -32,7 +32,7 @@ API：https://api.cybex.io/v1/order
 API：https://api.cybex.io/v1/trade   
 类型：HTTP GET   
 
-API定义的yaml file可以在GitHub访问：https://github.com/CybexDex/apiServer/blob/master/cybex_api_gateway.yaml
+API定义的yaml file可以在GitHub访问：https://github.com/CybexDex/apiExplorer/blob/master/cybex_api_server.yaml
 
 Swagger Editor可以帮助大家更为方便的浏览，具体可以把上述文件內容放到 https://editor.swagger.io/ 进行查看。
 
