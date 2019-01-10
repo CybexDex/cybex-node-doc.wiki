@@ -38,7 +38,7 @@
 * 区块对象及标识
   * [对象及ID](https://github.com/CybexDex/cybex-node-doc/wiki/区块链对象及ID)
 * ROME（实时交易引擎）
-  * [CYBEX API Server用户手册](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex_api_server_用户手册_v1.0.docx)
+  * [API Server用户手册](https://github.com/CybexDex/cybex-node-doc/blob/master/Cybex_api_server_用户手册_v1.0.docx)
 
 ### 操作结构及类型
 
