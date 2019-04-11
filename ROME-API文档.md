@@ -1,4 +1,4 @@
-CYBEX ROME的API Server可以分为两部分：1）Signer，2）api Server。用户需要在个人电脑上起Signer并且输入private key来签署交易请求。
+因去中心化交易所的特性，访问CYBEX ROME的API Server无须登陆，但交易操作需要用户用自己的私钥签名。我们为python和javascript用户提供了带有快速签名的library，其他语言的用户可以选择在个人电脑上起Signer程序并且配置account与private key来签署交易请求。
 
 ### Signer
 
@@ -38,6 +38,8 @@ Swagger Editor可以帮助大家更为方便的浏览，具体可以把上述文
 
 ### 示例及动态文档
 
-* CYBEX Python API：https://github.com/CybexDex/cybex-python
+* CYBEX Python API：https://github.com/CybexDex/RomeAPI
 
-* CYBEX API：https://cybexdex.github.io/apiExplorer
+* CYBEX API：https://apidoc.cybex.io/
+
+* Swagger Explorer：https://cybexdex.github.io/apiExplorer
