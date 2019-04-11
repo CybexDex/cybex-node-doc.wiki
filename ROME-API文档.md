@@ -40,6 +40,8 @@ Swagger Editor可以帮助大家更为方便的浏览，具体可以把上述文
 
 * CYBEX Python API：https://github.com/CybexDex/RomeAPI
 
+* CYBEX Python demo：https://github.com/CybexDex/cybex-python-demo
+
 * CYBEX API：https://apidoc.cybex.io/
 
 * Swagger Explorer：https://cybexdex.github.io/apiExplorer
