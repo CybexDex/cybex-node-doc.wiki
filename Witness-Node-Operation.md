@@ -48,8 +48,8 @@ unlocked >>> update_witness $ACCOUNT_NAME "$YOUR_URL" $BLOCK_SIGNING_PUBKEY true
 # 2.Environment Configuration
 2.1 Hardware prerequisities
 ```
-* 4 Core CPU or above
-* 16G Memory or above
+* 2 Core CPU or above
+* 8G Memory or above
 * 500G Storage or above
 * 10Mbit/s bandwidth or above
 * Linux OS（Ubuntu is recommended）
