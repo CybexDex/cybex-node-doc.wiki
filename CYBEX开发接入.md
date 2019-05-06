@@ -4,7 +4,7 @@
 
 * [如何搭建节点](https://github.com/CybexDex/how-to-run-cybex-node)
 * [节点插件介绍](https://github.com/CybexDex/cybex-node-doc/wiki/节点插件参数介绍)
-* [如何获取快照](https://github.com/CybexDex/cybex-node-doc/wiki/如何获取快照)
+* [如何获取快照](https://github.com/CybexDex/cybex-node-doc/blob/master/获取快照方法.pdf)
 * [连接测试节点](https://github.com/CybexDex/cybex-node-doc/wiki/CYBEX测试节点)
 
 ### 快速接入
