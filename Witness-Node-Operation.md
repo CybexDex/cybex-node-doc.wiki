@@ -90,6 +90,7 @@ curl --data '{"jsonrpc": "2.0", "method": "lookup_witness_accounts", "params": [
 # Get XXX-config.xml file
 mkdir -p ${CYBEX_ROOT}/config
 # get XXX-config.xml from cybex and save it to ${CYBEX_ROOT}/config
+```
 
 # 3.Start witness_node
 ```Bash
