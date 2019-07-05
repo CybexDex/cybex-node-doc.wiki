@@ -40,6 +40,7 @@
   * [私有化的智能资产](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/资产-通证)
   * [预测市场的资产](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/资产-通证)
 * [手续费池](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/手续费池)
+* [交易手续费](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/交易手续费)
 * [待解冻余额](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/待解冻余额)
 * [事务](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
   * [普通转账](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/事务)
