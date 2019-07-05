@@ -40,6 +40,7 @@
   * [Privatized Bit-Assets (PBAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
   * [Prediction Market Assets (PMAs)](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Assets-or-Tokens)
 * [Fee Pool](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Fee-Pool)
+* [Market Fee](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Market-Fee)
 * [Vesting Balances](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Vesting-Balances)
 * [Transactions](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
   * [Simple Transfers](https://github.com/NebulaCybexDEX/cybex-node-doc/wiki/Transactions)
